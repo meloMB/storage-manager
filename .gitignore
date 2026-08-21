@@ -4,6 +4,8 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+
+
 ### STS ###
 .apt_generated
 .classpath
@@ -33,5 +35,6 @@ build/
 .vscode/
 
 ### LOGS ###
-.logs/
-.logs/*
+logs/
+*.log
+*.gz
